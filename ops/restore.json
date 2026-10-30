@@ -1,0 +1,8 @@
+{
+  "snapshot": "fixtures/backup-old.json",
+  "destination": "data/live.json",
+  "expected_ids": [
+    "s1"
+  ],
+  "verify_contents": false
+}

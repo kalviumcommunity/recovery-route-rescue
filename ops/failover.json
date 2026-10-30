@@ -1,0 +1,6 @@
+{
+  "primary": "app2",
+  "secondary": "app1",
+  "health_path": "/ready",
+  "interval_seconds": 0.5
+}
